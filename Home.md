@@ -5,6 +5,13 @@ specifications for accessing data from the server
 
 ## Register
 
+url: /register
+request-type: POST
+
+{name: "the user's name",
+ password: "the user's password",
+ auth_token: "fb auth token"}
+
 ## Login
 
 ## Logout
