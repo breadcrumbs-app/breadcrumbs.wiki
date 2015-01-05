@@ -7,6 +7,7 @@ specifications for accessing data from the server
 
 ### Request Fields
 url: /register
+
 request-type: POST
 
 ### Response Fields
