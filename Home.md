@@ -5,12 +5,14 @@ specifications for accessing data from the server
 
 ## Register
 
-### Request Fields
 url: /register
 
 request-type: POST
 
+### Request Fields
+
 ### Response Fields
+
 
 ## Login
 
