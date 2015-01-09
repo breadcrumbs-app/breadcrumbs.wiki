@@ -20,3 +20,10 @@
 * user_id (`int`): Facebook ID of the user
 * offset (`int`): offset the first crumb to return
 * limit (`int`): number of crumbs to return
+
+### Response
+* latitude (`float`): 
+* longitude (`float`):
+* message (`string`):
+* user (`JSON OBJECT`): { user_id (`int`): Facebook ID of the user
+                          name (`string`): name of the user}
