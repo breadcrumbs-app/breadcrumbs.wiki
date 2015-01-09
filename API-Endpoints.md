@@ -13,7 +13,6 @@
 * user_id (`int`): Facebook ID of the user
 * timestamp (`int`): Unix time when the breadcrumb is dropped
 
-# Crumbs
 ## Get
 ### Parameters
 * latitude (`float`): Latitude of the breadcrumb's location
