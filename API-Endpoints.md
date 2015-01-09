@@ -22,7 +22,7 @@
 * limit (`int`): number of crumbs to return
 
 ### Response
-* Crumbs (`JSON Array`):
+* Crumbs (`JSON Array`): Array of Crumb JSON objects
  * latitude (`float`): Latitude of the breadcrumb's location
  * longitude (`float`): Longitude of the breadcrumb's location
  * message (`string`): Notes associated with the crumb
