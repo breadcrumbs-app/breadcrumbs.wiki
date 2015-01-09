@@ -22,8 +22,8 @@
 * limit (`int`): number of crumbs to return
 
 ### Response
-* latitude (`float`): 
-* longitude (`float`):
-* message (`string`):
-* user (`JSON OBJECT`): { user_id (`int`): Facebook ID of the user
-                          name (`string`): name of the user}
+* latitude (`float`): Latitude of the breadcrumb's location
+* longitude (`float`): Longitude of the breadcrumb's location
+* message (`string`): Notes associated with the crumb
+* user_id (`int`): Facebook ID of the user
+* name: name of the user
