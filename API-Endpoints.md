@@ -2,7 +2,7 @@
 |-----------------|----------------------|--------------|
 | 1. Add crumb    | `/crumbs`            | POST         |
 | 2. Delete crumb | `/crumbs/<id>`       | DELETE       |
-| 3. Update crumb | `/crumbs/<id>`       | PUT          |
+| 3. Update crumb | `/crumbs/<id>`       | PATCH        |
 | 4. Get crumbs   | `/users/<id>/crumbs` | GET          |
 
 # Crumbs
