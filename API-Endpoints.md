@@ -10,7 +10,6 @@
 ### Parameters
 * latitude (`float`): Latitude of the breadcrumb's location
 * longitude (`float`): Longitude of the breadcrumb's location
-* user_id (`int`): Facebook ID of the user
 * timestamp (`int`): Unix time when the breadcrumb is dropped
 * message (`string`): Optional message attached to the breadcrumb
 
